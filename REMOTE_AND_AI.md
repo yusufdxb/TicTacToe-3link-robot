@@ -223,13 +223,9 @@ Random(X)  vs Heuristic(O)                    4      25      71       4.0%
 
 **Minimax vs ChatGPT (requires API key):**
 
-GPT-4o makes legal moves and understands basic TicTacToe rules, but does
-not play optimally. In testing it performs at roughly heuristic level, 
-it wins immediately when possible and blocks obvious threats, but misses
-multi-move fork setups.
-
-Run `ai_tournament` with your API key to measure win and draw rates for your
-GPT model and temperature setting.
+No GPT tournament results are recorded in this repository. Run `ai_tournament`
+with your API key to measure win and draw rates for your GPT model and
+temperature setting, and compare them with the Minimax and Heuristic results above.
 
 ---
 
